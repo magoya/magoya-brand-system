@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es" data-theme="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Cómo lo hago · Brand Center Magoya</title>
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="icon" href="../assets/favicon/favicon.svg" type="image/svg+xml">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--color-canvas-meta); color: var(--ink-900); font-family: var(--font-body); line-height: 1.5; }
+    .shell { width: min(calc(100% - 2rem), 70rem); margin-inline: auto; }
+    .site-head { padding-block: 1rem; background: var(--green-950); color: var(--cream-50); }
+    .site-head a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; }
+    main { padding-block: clamp(2rem, 7vw, 5.5rem); }
+    .eyebrow { font-size: .85rem; font-weight: 800; margin: 0 0 .5rem; }
+    h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1.05; letter-spacing: -.05em; }
+    .intro { margin: 1rem 0 2rem; max-width: 58ch; font-size: 1.1rem; }
+    .tasks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; margin: 0; }
+    .tasks li { display: flex; flex-direction: column; align-items: flex-start; border-radius: 12px; background: var(--cream-50); border: 1px solid var(--color-hairline); padding: clamp(1rem, 3vw, 1.6rem); }
+    .tasks h2 { font-size: 1.3rem; margin: 0; }
+    .tasks p { margin: .45rem 0 1rem; }
+    .tasks a { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .5rem 1rem; border-radius: 44px; font-weight: 800; color: var(--green-950); background: var(--lime-500); text-underline-offset: .2em; }
+    .tasks a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    @media (max-width: 40rem) { .tasks { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <header class="site-head"><div class="shell"><a href="../">Brand Center Magoya</a></div></header>
+  <main class="shell">
+    <p class="eyebrow">Recursos públicos</p>
+    <h1>Cómo lo hago</h1>
+    <p class="intro">Elegí qué querés resolver y abrí la referencia de marca que ya está disponible.</p>
+    <ul class="tasks">
+      <li><h2>Armar una presentación</h2><p>Usá la presentación base como referencia de composición, jerarquía y uso de la marca.</p><a href="../library.html#deck">Ver las referencias de deck</a></li>
+      <li><h2>Escribir como Magoya</h2><p>Consultá el tono de marca y los ejemplos antes de escribir o revisar un texto.</p><a href="../voz.html">Leer la guía de voz</a></li>
+      <li><h2>Aplicar la identidad visual</h2><p>Revisá cómo usar el logo, la tipografía y la paleta en una pieza.</p><a href="../brand-book.html">Abrir la identidad visual</a></li>
+      <li><h2>Entender el Método Magoya</h2><p>Ubicá el Discovery dentro del método y revisá para qué sirve cada etapa.</p><a href="../estrategia.html#metodo">Ver las etapas del método</a></li>
+    </ul>
+  </main>
+</body>
+</html>
