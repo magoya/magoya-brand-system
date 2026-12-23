@@ -5,41 +5,63 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <title>Cómo lo hago · Brand Center Magoya</title>
-  <link rel="stylesheet" href="https://brand.magoya.com/tokens.css">
-  <link rel="icon" href="https://brand.magoya.com/assets/favicon/favicon.svg" type="image/svg+xml">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: var(--color-canvas-meta); color: var(--ink-900); font-family: var(--font-body); line-height: 1.5; }
-    .shell { width: min(calc(100% - 2rem), 70rem); margin-inline: auto; }
-    .site-head { padding-block: 1rem; background: var(--green-950); color: var(--cream-50); }
-    .site-head a { color: inherit; display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; }
-    main { padding-block: clamp(2rem, 7vw, 5.5rem); }
-    .eyebrow { font-size: .85rem; font-weight: 800; margin: 0 0 .5rem; }
-    h1 { margin: 0; font-size: clamp(2.5rem, 6vw, 5rem); line-height: 1.05; letter-spacing: -.05em; }
-    .intro { margin: 1rem 0 2rem; max-width: 58ch; font-size: 1.1rem; }
-    .tasks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: 0; list-style: none; margin: 0; }
-    .tasks li { display: flex; flex-direction: column; align-items: flex-start; border-radius: 12px; background: var(--cream-50); border: 1px solid var(--color-hairline); padding: clamp(1rem, 3vw, 1.6rem); }
-    .tasks h2 { font-size: 1.3rem; margin: 0; }
-    .tasks p { margin: .45rem 0 1rem; }
-    .tasks a { margin-top: auto; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .5rem 1rem; border-radius: 44px; font-weight: 800; color: var(--green-950); background: var(--lime-500); text-underline-offset: .2em; }
-    .tasks a:hover { text-decoration-thickness: 2px; }
-    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
-    @media (max-width: 40rem) { .tasks { grid-template-columns: minmax(0, 1fr); } }
-  </style>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="icon" href="/assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/nav.css">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--color-canvas-meta);color:var(--ink-900);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.mg-topbar{position:sticky;top:0;z-index:120;background:var(--green-950);box-shadow:0 4px 18px #0003}
+.mg-topbar a{color:var(--cream-300);font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px}
+.mg-topbar a:hover{background:var(--green-800);color:var(--cream-50)}
+.wrap{max-width:1320px;margin:auto;padding:62px 32px 72px}
+.head{margin-bottom:42px}
+.head .k{font-size:10px;line-height:1.4;font-weight:var(--weight-extra);letter-spacing:.16em;text-transform:uppercase;color:var(--emerald-700)}
+.head h1{font-size:clamp(2.35rem,4.2vw,3.7rem);line-height:.98;letter-spacing:-.035em;font-weight:var(--weight-extra);margin-top:7px}
+.head p{color:var(--gray-600);line-height:1.6;max-width:62ch;margin-top:16px}
+.task-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.task-card{padding:24px;background:var(--white);border:1px solid var(--color-hairline);border-radius:14px;display:flex;flex-direction:column;min-height:240px}
+a.task-card{transition:transform .18s}
+a.task-card:hover{transform:translateY(-3px)}
+.task-card>span{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gray-600)}
+.task-card h2{font-size:24px;line-height:1.12;letter-spacing:-.03em;margin:20px 0 12px}
+.task-card p{font-size:13px;line-height:1.6;color:var(--gray-600);margin-bottom:24px}
+.task-card>b,.task-card>small{font-size:13px;margin-top:auto}
+.task-card>small{color:var(--gray-600)}
+a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+footer{max-width:1320px;margin:0 auto;padding:0 32px 60px;color:var(--gray-600);font-size:13px;line-height:1.65}
+footer a:hover{text-decoration:underline}
+@media(max-width:1000px){.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mg-topbar{flex-wrap:wrap;overflow:visible}.mg-topbar a.program-link{margin-left:0}}
+@media(max-width:600px){.wrap{padding:28px 20px 54px}.head{margin-bottom:28px}.task-grid{grid-template-columns:1fr}.task-card{min-height:210px}.mg-topbar{padding:10px 14px;gap:3px}.mg-topbar .brandmark{width:100%;margin-bottom:4px}.mg-topbar .brandmark img{height:25px}.mg-topbar a,.nav-group{font-size:12px}footer{padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){a.task-card{transition:none}a.task-card:hover{transform:none}}
+</style>
 </head>
 <body>
-  <header class="site-head"><div class="shell"><a href="https://brand.magoya.com/">Brand Center Magoya</a></div></header>
-  <main class="shell">
-    <p class="eyebrow">Guía interna · Magoya</p>
+<nav class="mg-topbar" aria-label="Navegación principal">
+<a class="brandmark" href="/" aria-label="Inicio de Brand"><img src="/assets/magoya-wordmark-cream.svg" alt="Magoya"></a>
+<a href="/index.html">Inicio</a>
+<details class="nav-group"><summary>Conocer la marca</summary><div><a href="/estrategia.html">Estrategia</a><a href="/voz.html">Voz</a><a href="/lenguaje.html">Lenguaje</a><a href="/aplicacion.html">Aplicación</a><a href="/brand-book.html">Identidad visual</a></div></details>
+<a href="/library.html">Recursos</a><a href="/ai.html">Integrar con AI</a><a href="/ai-en-campo/" class="program-link">IA en Campo ↗</a>
+<a class="lang" href="/en/index.html" hreflang="en" lang="en" title="English edition">EN</a>
+</nav>
+<main class="wrap">
+  <header class="head">
+    <p class="k">Guía interna · Magoya</p>
     <h1>Cómo lo hago</h1>
-    <p class="intro">Elegí qué querés hacer y abrí el recurso correspondiente con tu cuenta de trabajo.</p>
-    <ul class="tasks">
-      <li><h2>Armar una presentación o deck</h2><p>Pedile a Claude que utilice la “presentación base” del Magoya Design System como referencia de composición, jerarquía y uso de marca.</p><a href="https://claude.ai/new" rel="noreferrer">Abrir Claude</a></li>
-      <li><h2>Escribir un texto de Magoya</h2><p>Utilizá el Proyecto de Claude con el tono de marca y los lineamientos para escribir de acuerdo a nuestra identidad.</p><a href="https://claude.ai/cowork/project/01a0fe34-e2ec-7262-80a9-cdf5b0079b30" rel="noreferrer">Ver Proyecto Brand Magoya</a></li>
-      <li><h2>Armar una propuesta comercial</h2><p>Utilizá la base para crear propuestas comerciales en Claude.</p><a href="https://claude.ai/cowork/project/01a1c14d-3db7-772c-9d2e-114b3cdc37f2" rel="noreferrer">Ver Artifact de propuestas</a></li>
-      <li><h2>Hacer un Discovery</h2><p>Accedé a la guía para entender el Método Magoya y tomá los ejemplos para armar tus propias propuestas.</p><small>Enlace a la guía del Método pendiente</small></li>
-      <li><h2>Escribir como vocero</h2><p>Descargá los skills necesarios para escribir como vocero de Magoya. Además, contactala a Ayelén Iñigo para que te ayude en la configuración.</p><a href="https://drive.google.com/drive/folders/1m9Us9cka57M0rr-dEHjLqiWZoFniQ6Gn" rel="noreferrer">Ver skills y guía de vocería</a></li>
-    </ul>
-  </main>
+    <p>Elegí qué querés hacer y abrí el recurso correspondiente con tu cuenta de trabajo.</p>
+  </header>
+  <div class="task-grid">
+    <a class="task-card" href="https://claude.ai/new" rel="noreferrer"><span>Presentaciones</span><h2>Armar una presentación o deck</h2><p>Pedile a Claude que utilice la “presentación base” del Magoya Design System como referencia de composición, jerarquía y uso de marca.</p><b>Abrir Claude <span aria-hidden="true">→</span></b></a>
+    <a class="task-card" href="https://claude.ai/cowork/project/01a0fe34-e2ec-7262-80a9-cdf5b0079b30" rel="noreferrer"><span>Voz y lenguaje</span><h2>Escribir un texto de Magoya</h2><p>Utilizá el Proyecto de Claude con el tono de marca y los lineamientos para escribir de acuerdo a nuestra identidad.</p><b>Ver Proyecto Brand Magoya <span aria-hidden="true">→</span></b></a>
+    <a class="task-card" href="https://claude.ai/cowork/project/01a1c14d-3db7-772c-9d2e-114b3cdc37f2" rel="noreferrer"><span>Propuestas</span><h2>Armar una propuesta comercial</h2><p>Utilizá la base para crear propuestas comerciales en Claude.</p><b>Ver Artifact de propuestas <span aria-hidden="true">→</span></b></a>
+    <article class="task-card task-pending"><span>Método Magoya</span><h2>Hacer un Discovery</h2><p>Accedé a la guía para entender el Método Magoya y tomá los ejemplos para armar tus propias propuestas.</p><small>Enlace a la guía del Método pendiente</small></article>
+    <a class="task-card" href="https://drive.google.com/drive/folders/1m9Us9cka57M0rr-dEHjLqiWZoFniQ6Gn" rel="noreferrer"><span>Vocería</span><h2>Escribir como vocero</h2><p>Descargá los skills necesarios para escribir como vocero de Magoya. Además, contactala a Ayelén Iñigo para que te ayude en la configuración.</p><b>Ver skills y guía de vocería <span aria-hidden="true">→</span></b></a>
+  </div>
+</main>
+<footer>
+  Magoya · Sistema de marca · <a href="/estrategia.html">Estrategia</a> · <a href="/brand-book.html">Identidad visual</a> · <a href="/ai.html">Integrar con AI</a> · <a href="/ROADMAP.md">Documentación del sistema</a>
+</footer>
+<script src="/nav.js"></script>
 </body>
 </html>
