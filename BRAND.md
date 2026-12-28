@@ -43,7 +43,7 @@ En inglés (EN p. 14): *Usage: tools that get adopted and used* · *Integration:
 
 **Razones para creer (pp. 21–25).** Trece, con versión corta y larga en `estrategia.html`. La 09 es «Generamos valor desde el principio: ciclos cortos con avances concretos y medibles». La 10 es la cifra de clientes del playbook (las otras cifras aprobadas están en `ai/facts.json`, como «más de nueve años», p. 9): «El 95% de nuestros clientes es promotor de Magoya y la relación promedio supera los 5 años». La edición en inglés suma a la 12: "For now, it runs only in Argentina." (EN p. 22).
 
-**El Método Magoya (p. 26). No se hace ejecución sin Discovery.** 1 · Discovery · 2 · Ideación · 3 · Planificación · 4 · Ejecución · 5 · Medición y evolución. Cada etapa tiene acuerdos, entregables y métricas. El Método Magoya es un activo, no una marca (p. 54).
+**El Método Magoya (p. 26). No hay ejecución sin método.** 1 · Discovery · 2 · Ideación · 3 · Planificación · 4 · Ejecución · 5 · Evolución. Cada etapa tiene acuerdos y entregables; la medición es constante: se define en Planificación y se mide desde Ejecución, no es una etapa. Las etapas se pueden acortar o acelerar, pero no se saltean. Actualización del Método: lineamiento de Marca del 28/12/2026. El Método Magoya es un activo, no una marca (p. 54).
 
 **Valores (p. 27):** Coraje · Evidence-driven · Compromiso · Cocreación. En inglés (EN p. 28): Courage · Evidence-driven · Follow-through · Built together. **Pilares (p. 28):** Perspectiva ante todo · Articular para hacer que pase · Pensamiento iterativo · Enseñar a pescar (EN p. 29: Perspective first · Connect the pieces · Move and learn · Capability stays).
 

@@ -49,7 +49,7 @@ Confirmá que tenés **objetivo, audiencia, canal (y formato), idioma y fuente d
 ## Reglas verbales
 
 - Definición (obligatorio): consultora hands-on en software y AI para empresas del agro. "Estrategia y ejecución" no la define: lo reemplaza hands-on. "Tecnología" no reemplaza a "software y AI". En inglés, *consulting firm*, nunca *consultancy*, *consultant* ni *agency*. El tagline va siempre en inglés.
-- Espacios (nombres obligatorios): Estrategia · Diseño y desarrollo · Adopción y uso. Método Magoya: Discovery, ideación, planificación, ejecución, medición y evolución; no se hace ejecución sin Discovery.
+- Espacios (nombres obligatorios): Estrategia · Diseño y desarrollo · Adopción y uso. Método Magoya: Discovery, ideación, planificación, ejecución y evolución; no hay ejecución sin método. Las etapas se pueden acortar o acelerar, pero no se saltean. La medición es constante: se define en Planificación y se mide desde Ejecución, no es una etapa.
 - Territorios: Uso 50% · Integración 30% · Hands-on colaborativo 20% ("Trabajamos dentro del problema, junto a tu equipo."). Planifica contenidos; no se fuerza en cada texto.
 - Rasgos, en orden: Estratega, Responsable, Curiosa, Franca; en inglés, Responsable es siempre *Accountable*, nunca *responsible*. Convicción sin soberbia, constructiva, clara y honesta. Pruebas, no adjetivos.
 - Se escribe **AI** en cualquier idioma. Única excepción: el nombre propio **IA en Campo**.
