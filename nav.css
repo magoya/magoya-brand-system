@@ -32,3 +32,6 @@
 /* idioma en la misma página (brand-book, library, icons y logos con ?lang=en): se ve solo el texto del idioma activo */
 html:not([data-lang="en"]) [data-l="en"]{display:none!important}
 html[data-lang="en"] [data-l="es"]{display:none!important}
+
+
+.nav-group a[data-brand-playbook]{border-top:1px solid var(--green-700);margin-top:5px;padding-top:11px;white-space:normal;line-height:1.45}

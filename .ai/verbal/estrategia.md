@@ -219,7 +219,7 @@ Versión corta en español e inglés. La versión larga está debajo de la tabla
 | # | Español (corta) | English (short) |
 |---|---|---|
 | 01 | **Entendemos el agro. Sabemos de software.** Combinamos un profundo conocimiento del agro con capacidades avanzadas en software y AI. Nuestro equipo reúne especialistas en agro, producto, ingeniería y customer success. | **We understand agriculture. We know software.** We pair deep knowledge of agriculture with advanced software and AI capabilities. Our teams bring together agronomy, product, engineering, and customer success. |
-| 02 | **Tenemos un método.** Trabajamos de punta a punta con el Método Magoya: Discovery, ideación, planificación, ejecución, y medición y evolución. Cada etapa tiene acuerdos, entregables y métricas. | **We have a method.** We work end to end with the Magoya Method: Discovery, Ideation, Planning, Execution, and Measurement and evolution. Every stage has agreements, deliverables, and metrics. |
+| 02 | **Tenemos un método.** Trabajamos de punta a punta con el Método Magoya: Discovery, ideación, planificación, ejecución y evolución. Cada etapa tiene acuerdos y entregables; la medición es constante. | **We have a method.** We work end to end with the Magoya Method: Discovery, Ideation, Planning, Execution, and Evolution. Every stage has agreements and deliverables; measurement is continuous. |
 | 03 | **Somos hands-on. No somos teóricos.** Proponemos lo que se puede ejecutar y estamos dispuestos a implementarlo. | **We're hands-on, not theorists.** Our consulting doesn't end in a recommendation. We propose what can be executed, and we're ready to implement it. |
 | 04 | **Combinamos calidad y velocidad.** La experiencia en el dominio reduce la curva de entendimiento sin sacrificar profundidad. Avanzamos con entregas frecuentes y excelencia técnica. | **We combine quality and speed.** Domain expertise shortens the ramp-up without making the work shallower. Frequent deliveries, technical excellence. |
 | 05 | **Dejamos capacidad instalada.** Resolvemos el problema con el cliente, compartimos metodología y transferimos conocimiento. La relación no depende de que Magoya esté siempre presente. | **Capability stays.** We solve the problem with the client, share our method, and transfer knowledge. The relationship doesn't depend on Magoya always being there. |
@@ -234,7 +234,7 @@ Versión corta en español e inglés. La versión larga está debajo de la tabla
 
 **Versiones largas (ES).**
 1. **Entendemos el agro. Sabemos de software.** Combinamos un profundo conocimiento del agro con capacidades avanzadas en software y AI. Nuestro equipo combina especialistas en agro, producto, ingeniería y customer success. Entendemos los desafíos del negocio y del terreno, a las personas que los viven y el contexto en el que el producto tiene que funcionar.
-2. **Tenemos un método para identificar oportunidades y transformarlas en soluciones.** Trabajamos de punta a punta con el Método Magoya, una forma propia de abordar los desafíos que combina Discovery, ideación, planificación, ejecución, medición y evolución. Cada etapa tiene acuerdos, entregables y métricas que permiten avanzar con foco, claridad y velocidad, manteniendo el nivel de calidad esperado.
+2. **Tenemos un método para identificar oportunidades y transformarlas en soluciones.** Trabajamos de punta a punta con el Método Magoya, una forma propia de abordar los desafíos que combina Discovery, ideación, planificación, ejecución y evolución. Cada etapa tiene acuerdos y entregables que permiten avanzar con foco, claridad y velocidad, manteniendo el nivel de calidad esperado.
 3. **Somos hands-on. No somos teóricos.** Nuestra consultoría no termina en una recomendación. Proponemos lo que se puede ejecutar y estamos dispuestos a implementarlo: estrategia, diseño, desarrollo, medición y uso.
 4. **Combinamos calidad y velocidad.** Nuestra experiencia en el dominio y la integración de capacidades nos permite reducir la curva de entendimiento sin sacrificar profundidad, y avanzar más rápido hacia soluciones que funcionan y resuelven problemas, manteniendo siempre la excelencia técnica en el desarrollo.
 5. **Dejamos capacidad instalada.** Resolvemos el problema con el cliente, compartimos metodología, transferimos conocimiento. La relación no depende de que Magoya esté siempre presente, sino de que el cliente quede mejor preparado para seguir avanzando.
@@ -249,7 +249,7 @@ Versión corta en español e inglés. La versión larga está debajo de la tabla
 
 **Long versions (EN).**
 1. **We understand agriculture. We know software.** We pair deep knowledge of agriculture with advanced software and AI capabilities. Our teams bring together agronomy, product, engineering, and customer success. We understand the challenges of the business and the field, the people who live them, and the context the product has to work in.
-2. **We have a method.** We have a method to identify opportunities and turn them into solutions. We work end to end with the Magoya Method, our own way of approaching challenges that combines Discovery, Ideation, Planning, Execution, and Measurement and evolution. Each stage has agreements, deliverables, and metrics that let us move forward with focus, clarity, and speed, while maintaining the expected level of quality.
+2. **We have a method.** We have a method to identify opportunities and turn them into solutions. We work end to end with the Magoya Method, our own way of approaching challenges that combines Discovery, Ideation, Planning, Execution, and Evolution. Each stage has agreements and deliverables that let us move forward with focus, clarity, and speed, while maintaining the expected level of quality.
 3. **We're hands-on, not theorists.** Our consulting doesn't end with a recommendation. We propose what can actually be executed, and we're ready to implement it: strategy, design, development, measurement, and use.
 4. **We combine quality and speed.** Our domain expertise and the integration of our capabilities let us shorten the learning curve without sacrificing depth, and move faster toward solutions that work and solve problems, always maintaining technical excellence in development.
 5. **Capability stays.** We solve the problem together with the client, share our method, and transfer knowledge so the client builds its own capability. The relationship doesn't depend on Magoya always being there, but on the client being better prepared to keep moving forward.
@@ -264,7 +264,7 @@ Versión corta en español e inglés. La versión larga está debajo de la tabla
 
 Nota: el asesoramiento agronómico es una razón para creer, no un servicio (p. 12). Las cifras de la razón 10 (95% promotores, más de 5 años) son las del playbook; para usarlas en una pieza, chequeá `ai/facts.json`.
 
-## 11. El Método Magoya · No se hace ejecución sin Discovery (p. 26)
+## 11. El Método Magoya · No hay ejecución sin método (p. 26; actualización de Marca, 28/12/2026)
 
 Es la forma de trabajar de Magoya. Es un activo, no una marca (p. 54).
 
@@ -273,20 +273,20 @@ Es la forma de trabajar de Magoya. Es un activo, no una marca (p. 54).
 | 1 · Discovery | Hacemos una inmersión completa en los problemas a solucionar junto a stakeholders y usuarios, y analizamos materiales y datos disponibles. | Mismo entendimiento del problema. Findings priorizados y acordados junto a stakeholders. Cierra con workshop. |
 | 2 · Ideación | Opciones de diseño de solución, construidas con el cliente. | Alternativas de solución con sus trade-offs y una opción ponderada. Cierra con workshop de selección. |
 | 3 · Planificación | Se trabaja en un plan de ejecución y estrategia de medición, con las hipótesis y los KPI definidos. | Plan acordado con recursos, roadmap, entregables y métricas esperadas. |
-| 4 · Ejecución | Implementamos de forma iterativa con avances esperables y ajustes. | Resultados validados en ciclos cortos. |
-| 5 · Medición y evolución | Se mide contra los KPI acordados y el aprendizaje alimenta el próximo ciclo. | Evidencia de impacto y una decisión por tomar: escalar, ajustar o cambiar de rumbo. |
+| 4 · Ejecución | Implementamos de forma iterativa, con avances esperables y ajustes. Medimos desde esta etapa contra los KPI acordados. | Resultados validados en ciclos cortos. |
+| 5 · Evolución | El aprendizaje y la evidencia de la medición alimentan el próximo ciclo. | Evidencia de impacto y una decisión por tomar: escalar, ajustar o cambiar de rumbo. |
 
 | Stage | What happens | What the client gets |
 |---|---|---|
 | 1 · Discovery | We immerse ourselves in the problem with stakeholders and users, and analyze the available materials and data. | A shared understanding of the problem and prioritized findings agreed with stakeholders. Closes with a workshop. |
 | 2 · Ideation | We build solution options together with the client. | Solution alternatives with their trade-offs and a weighted recommendation. Closes with a selection workshop. |
 | 3 · Planning | We build an execution plan and a measurement strategy, with clear hypotheses and KPIs. | An agreed plan with resources, roadmap, deliverables, and expected metrics. |
-| 4 · Execution | We implement iteratively, with visible progress and adjustments along the way. | Results validated in short cycles. |
-| 5 · Measurement and evolution | We measure against the agreed KPIs, and what we learn feeds the next cycle. | Evidence of impact and a clear decision: scale, adjust, or change course. |
+| 4 · Execution | We implement iteratively, with visible progress and adjustments along the way. From this stage, we measure against the agreed KPIs. | Results validated in short cycles. |
+| 5 · Evolution | What we learn from ongoing measurement feeds the next cycle. | Evidence of impact and a clear decision: scale, adjust, or change course. |
 
-**¿Qué diferencia a nuestra forma de hacer?** Conocimiento de dominio agro, nuestra ecuación de tiempo-calidad, el traspaso del método y conocimiento directamente al equipo del cliente, y que cada etapa se cierra de manera rigurosa con un acuerdo y una métrica. (EN: Deep agriculture expertise. A time-quality equation that doesn't trade one for the other. Transfer of the method to the client's team. And every stage closes with an agreement and a metric.)
+**¿Qué diferencia a nuestra forma de hacer?** Conocimiento de dominio agro, nuestra ecuación de tiempo-calidad, el traspaso del método y conocimiento directamente al equipo del cliente, y que cada etapa se cierra de manera rigurosa con un acuerdo, y la medición acompaña desde Ejecución. (EN: Deep agriculture expertise. A time-quality equation that doesn't trade one for the other. Transfer of the method to the client's team. Every stage closes with an agreement, and continuous measurement starts in Execution.)
 
-**Regla.** No se hace ejecución sin Discovery. El Discovery se puede acortar, acelerar e incluso solapar con parte de la ejecución, pero nunca anular. (EN: No execution without Discovery. It can be shortened, accelerated, or overlapped with execution. It is never skipped.)
+**Regla.** No hay ejecución sin método. Las etapas se pueden acortar o acelerar, pero no se saltean. La medición es constante: se define en Planificación y se mide desde Ejecución; no es una etapa. (EN: No execution without a method. Stages can be shortened or accelerated, but none is skipped. Measurement is continuous: defined in Planning and carried out from Execution onward; it is not a stage.)
 
 ## 12. Valores · Cómo nos comportamos (p. 27)
 

@@ -35,3 +35,17 @@
   }
   l.addEventListener('click', function(){ if(location.hash) l.href = l.href.split('#')[0] + location.hash; });
 })();
+
+
+/* Brand Voice Playbook: resource stays in Drive with its existing access controls. */
+(function(){
+  var menu=document.querySelector('.mg-topbar .nav-group > div');
+  if(!menu || menu.querySelector('[data-brand-playbook]')) return;
+  var en=document.documentElement.lang==='en' || document.documentElement.getAttribute('data-lang')==='en';
+  var a=document.createElement('a');
+  a.setAttribute('data-brand-playbook','');
+  a.href=en?'https://drive.google.com/file/d/1pGO3hhbjDHj0V57wXe2-ubUfBfQHyZSR/view':'https://drive.google.com/file/d/1Owef1NpHPAGtRK4l6LPylv0K_a5-QKAn/view';
+  a.rel='noreferrer';
+  a.textContent=en?'Download Brand Voice Playbook (PDF) ↗':'Descargar Brand Voice Playbook (PDF) ↗';
+  menu.appendChild(a);
+})();

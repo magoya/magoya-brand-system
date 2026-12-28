@@ -35,6 +35,18 @@ footer a:hover{text-decoration:underline}
 @media(max-width:1000px){.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mg-topbar{flex-wrap:wrap;overflow:visible}.mg-topbar a.program-link{margin-left:0}}
 @media(max-width:600px){.wrap{padding:28px 20px 54px}.head{margin-bottom:28px}.task-grid{grid-template-columns:1fr}.task-card{min-height:210px}.mg-topbar{padding:10px 14px;gap:3px}.mg-topbar .brandmark{width:100%;margin-bottom:4px}.mg-topbar .brandmark img{height:25px}.mg-topbar a,.nav-group{font-size:12px}footer{padding-inline:20px}}
 @media(prefers-reduced-motion:reduce){a.task-card{transition:none}a.task-card:hover{transform:none}}
+/* Mandatory prerequisite; use Brand green as the surface and lime only for emphasis/CTA. */
+.skills-step{background:var(--green-900);color:var(--cream-50);border-radius:14px;padding:26px;margin-bottom:22px}
+.skills-step .step-k{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--lime-500)}
+.skills-step h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;letter-spacing:-.03em;margin:9px 0}
+.skills-step p{color:var(--cream-100);font-size:14px;line-height:1.55}
+.skill-grid{margin-top:21px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.skill-resource{display:flex;flex-direction:column;gap:14px;padding:16px;border:1px solid var(--green-700);border-radius:10px;background:var(--green-800)}
+.skill-resource h3{font-size:15px;line-height:1.35;font-weight:700}
+.skill-resource a{display:inline-flex;align-items:center;justify-content:space-between;gap:8px;background:var(--lime-500);color:var(--green-950);font-weight:800;font-size:13px;padding:11px 13px;border-radius:7px;margin-top:auto}
+.skill-resource a:hover{background:var(--lime-300)}
+.skill-resource a:focus-visible{outline:3px solid var(--cream-50)}
+@media(max-width:750px){.skill-grid{grid-template-columns:1fr}.skills-step{padding:20px}}
 </style>
 </head>
 <body>
@@ -43,7 +55,7 @@ footer a:hover{text-decoration:underline}
 <a href="/index.html">Inicio</a>
 <details class="nav-group"><summary>Conocer la marca</summary><div><a href="/estrategia.html">Estrategia</a><a href="/voz.html">Voz</a><a href="/lenguaje.html">Lenguaje</a><a href="/aplicacion.html">Aplicación</a><a href="/brand-book.html">Identidad visual</a></div></details>
 <a href="/library.html">Recursos</a><a href="/ai.html">Integrar con AI</a><a href="/ai-en-campo/" class="program-link">IA en Campo ↗</a>
-<a class="lang" href="/en/index.html" hreflang="en" lang="en" title="English edition">EN</a>
+<a class="lang" href="/en/como-lo-hago/" hreflang="en" lang="en" title="English edition">EN</a>
 </nav>
 <main class="wrap">
   <header class="head">
@@ -51,11 +63,17 @@ footer a:hover{text-decoration:underline}
     <h1>Cómo lo hago</h1>
     <p>Elegí qué querés hacer y abrí el recurso correspondiente con tu cuenta de trabajo.</p>
   </header>
+  <section class="skills-step" aria-labelledby="skills-title">
+    <div class="step-k">01 · Paso obligatorio</div>
+    <h2 id="skills-title">Primer paso: descargá los skills</h2>
+    <p>Antes de empezar cualquiera de las tareas, descargá los tres skills y cargalos en tu cuenta de Claude.</p>
+    <div class="skill-grid"><article class="skill-resource"><h3>Voz de marca Magoya</h3><a href="https://drive.google.com/file/d/1pMS3yElINLnnNJw9KavSExaxh5s-Z_z5/view" rel="noreferrer" aria-label="Descargar Voz de marca Magoya">Descargar skill <span aria-hidden="true">↗</span></a></article><article class="skill-resource"><h3>Presentaciones Magoya</h3><a href="https://drive.google.com/file/d/1-72nH2eZV8Pu7nHJTOv_ga9ThGC9TToz/view" rel="noreferrer" aria-label="Descargar Presentaciones Magoya">Descargar skill <span aria-hidden="true">↗</span></a></article><article class="skill-resource"><h3>Portadas de LinkedIn Magoya</h3><a href="https://drive.google.com/file/d/1fqfO1xBWAaxk5asJfPL-Wj4rCM7p09Dg/view" rel="noreferrer" aria-label="Descargar Portadas de LinkedIn Magoya">Descargar skill <span aria-hidden="true">↗</span></a></article></div>
+  </section>
   <div class="task-grid">
     <a class="task-card" href="https://claude.ai/new" rel="noreferrer"><span>Presentaciones</span><h2>Armar una presentación o deck</h2><p>Pedile a Claude que utilice la “presentación base” del Magoya Design System como referencia de composición, jerarquía y uso de marca.</p><b>Abrir Claude <span aria-hidden="true">→</span></b></a>
     <a class="task-card" href="https://claude.ai/cowork/project/01a0fe34-e2ec-7262-80a9-cdf5b0079b30" rel="noreferrer"><span>Voz y lenguaje</span><h2>Escribir un texto de Magoya</h2><p>Utilizá el Proyecto de Claude con el tono de marca y los lineamientos para escribir de acuerdo a nuestra identidad.</p><b>Ver Proyecto Brand Magoya <span aria-hidden="true">→</span></b></a>
     <a class="task-card" href="https://claude.ai/cowork/project/01a1c14d-3db7-772c-9d2e-114b3cdc37f2" rel="noreferrer"><span>Propuestas</span><h2>Armar una propuesta comercial</h2><p>Utilizá la base para crear propuestas comerciales en Claude.</p><b>Ver Artifact de propuestas <span aria-hidden="true">→</span></b></a>
-    <article class="task-card task-pending"><span>Método Magoya</span><h2>Hacer un Discovery</h2><p>Accedé a la guía para entender el Método Magoya y tomá los ejemplos para armar tus propias propuestas.</p><small>Enlace a la guía del Método pendiente</small></article>
+    <a class="task-card" href="https://claude.ai/artifact/BWoa9KBPLzvRvdRuAef6fR?sk=NmJp42L0wQc4xLHJUt2Lgw#slide-416fa8d05d2e" rel="noreferrer"><span>Método Magoya</span><h2>Hacer un Discovery</h2><p>Accedé a la guía para entender el Método Magoya y tomá los ejemplos para armar tus propias propuestas.</p><b>Ver guía del Método Magoya <span aria-hidden="true">→</span></b></a>
     <a class="task-card" href="https://drive.google.com/drive/folders/1m9Us9cka57M0rr-dEHjLqiWZoFniQ6Gn" rel="noreferrer"><span>Vocería</span><h2>Escribir como vocero</h2><p>Descargá los skills necesarios para escribir como vocero de Magoya. Además, contactala a Ayelén Iñigo para que te ayude en la configuración.</p><b>Ver skills y guía de vocería <span aria-hidden="true">→</span></b></a>
   </div>
 </main>
