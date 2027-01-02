@@ -8,46 +8,7 @@
   <link rel="stylesheet" href="/tokens.css">
   <link rel="icon" href="/assets/favicon/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/nav.css">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--color-canvas-meta);color:var(--ink-900);font-family:var(--font-body);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.mg-topbar{position:sticky;top:0;z-index:120;background:var(--green-950);box-shadow:0 4px 18px #0003}
-.mg-topbar a{color:var(--cream-300);font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px}
-.mg-topbar a:hover{background:var(--green-800);color:var(--cream-50)}
-.wrap{max-width:1320px;margin:auto;padding:62px 32px 72px}
-.head{margin-bottom:42px}
-.head .k{font-size:10px;line-height:1.4;font-weight:var(--weight-extra);letter-spacing:.16em;text-transform:uppercase;color:var(--emerald-700)}
-.head h1{font-size:clamp(2.35rem,4.2vw,3.7rem);line-height:.98;letter-spacing:-.035em;font-weight:var(--weight-extra);margin-top:7px}
-.head p{color:var(--gray-600);line-height:1.6;max-width:62ch;margin-top:16px}
-.task-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.task-card{padding:24px;background:var(--white);border:1px solid var(--color-hairline);border-radius:14px;display:flex;flex-direction:column;min-height:240px}
-a.task-card{transition:transform .18s}
-a.task-card:hover{transform:translateY(-3px)}
-.task-card>span{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gray-600)}
-.task-card h2{font-size:24px;line-height:1.12;letter-spacing:-.03em;margin:20px 0 12px}
-.task-card p{font-size:13px;line-height:1.6;color:var(--gray-600);margin-bottom:24px}
-.task-card>b,.task-card>small{font-size:13px;margin-top:auto}
-.task-card>small{color:var(--gray-600)}
-a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-footer{max-width:1320px;margin:0 auto;padding:0 32px 60px;color:var(--gray-600);font-size:13px;line-height:1.65}
-footer a:hover{text-decoration:underline}
-@media(max-width:1000px){.task-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.mg-topbar{flex-wrap:wrap;overflow:visible}.mg-topbar a.program-link{margin-left:0}}
-@media(max-width:600px){.wrap{padding:28px 20px 54px}.head{margin-bottom:28px}.task-grid{grid-template-columns:1fr}.task-card{min-height:210px}.mg-topbar{padding:10px 14px;gap:3px}.mg-topbar .brandmark{width:100%;margin-bottom:4px}.mg-topbar .brandmark img{height:25px}.mg-topbar a,.nav-group{font-size:12px}footer{padding-inline:20px}}
-@media(prefers-reduced-motion:reduce){a.task-card{transition:none}a.task-card:hover{transform:none}}
-/* Mandatory prerequisite; use Brand green as the surface and lime only for emphasis/CTA. */
-.skills-step{background:var(--green-900);color:var(--cream-50);border-radius:14px;padding:26px;margin-bottom:22px}
-.skills-step .step-k{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--lime-500)}
-.skills-step h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.1;letter-spacing:-.03em;margin:9px 0}
-.skills-step p{color:var(--cream-100);font-size:14px;line-height:1.55}
-.skill-grid{margin-top:21px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.skill-resource{display:flex;flex-direction:column;gap:14px;padding:16px;border:1px solid var(--green-700);border-radius:10px;background:var(--green-800)}
-.skill-resource h3{font-size:15px;line-height:1.35;font-weight:700}
-.skill-resource a{display:inline-flex;align-items:center;justify-content:space-between;gap:8px;background:var(--lime-500);color:var(--green-950);font-weight:800;font-size:13px;padding:11px 13px;border-radius:7px;margin-top:auto}
-.skill-resource a:hover{background:var(--lime-300)}
-.skill-resource a:focus-visible{outline:3px solid var(--cream-50)}
-@media(max-width:750px){.skill-grid{grid-template-columns:1fr}.skills-step{padding:20px}}
-</style>
+  <link rel="stylesheet" href="/como-lo-hago.css">
 </head>
 <body>
 <nav class="mg-topbar" aria-label="Main navigation">
@@ -69,7 +30,7 @@ footer a:hover{text-decoration:underline}
     <div class="step-k">01 · Required step</div>
     <h2 id="skills-title">First step: download the skills</h2>
     <p>Before starting any of the tasks below, download all three skills and upload them to your Claude account.</p>
-    <div class="skill-grid"><article class="skill-resource"><h3>Magoya brand voice</h3><a href="https://drive.google.com/file/d/1RkVskxiZCyw4VNVYYEV3gomJkaqudpm8/view" rel="noreferrer" aria-label="Download Magoya brand voice">Download skill <span aria-hidden="true">↗</span></a></article><article class="skill-resource"><h3>Magoya presentations</h3><a href="https://drive.google.com/file/d/1b8Zreu0v8dQgbJ5BR7KqIXbGZtzwJcVY/view" rel="noreferrer" aria-label="Download Magoya presentations">Download skill <span aria-hidden="true">↗</span></a></article><article class="skill-resource"><h3>Magoya LinkedIn covers</h3><a href="https://drive.google.com/file/d/1D-S9_SOxRn6xm1q0jFExQTFsNiKc5w3f/view" rel="noreferrer" aria-label="Download Magoya LinkedIn covers">Download skill <span aria-hidden="true">↗</span></a></article></div>
+    <div class="skill-grid"><article class="skill-resource"><h3>Magoya brand voice</h3><a href="https://drive.google.com/file/d/1RkVskxiZCyw4VNVYYEV3gomJkaqudpm8/view" rel="noreferrer" aria-label="Download skill: Magoya brand voice">Download skill <span aria-hidden="true">↗</span></a></article><article class="skill-resource"><h3>Magoya presentations</h3><a href="https://drive.google.com/file/d/1b8Zreu0v8dQgbJ5BR7KqIXbGZtzwJcVY/view" rel="noreferrer" aria-label="Download skill: Magoya presentations">Download skill <span aria-hidden="true">↗</span></a></article><article class="skill-resource"><h3>Magoya LinkedIn covers</h3><a href="https://drive.google.com/file/d/1D-S9_SOxRn6xm1q0jFExQTFsNiKc5w3f/view" rel="noreferrer" aria-label="Download skill: Magoya LinkedIn covers">Download skill <span aria-hidden="true">↗</span></a></article></div>
   </section>
   <div class="task-grid">
     <a class="task-card" href="https://claude.ai/new" rel="noreferrer"><span>Presentations</span><h2>Create a presentation or deck</h2><p>Ask Claude to use the Magoya Design System’s “base presentation” as a reference for composition, hierarchy and brand usage.</p><b>Open Claude <span aria-hidden="true">→</span></b></a>
